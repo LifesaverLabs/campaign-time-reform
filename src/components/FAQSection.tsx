@@ -18,7 +18,7 @@ const faqs = [
   {
     question: "Is this partisan?",
     answer:
-      "No. The campaign slog affects candidates and voters across the political spectrum. Both major parties suffer from exhaustion, divided attention among officeholders, and the filtering out of potential candidates who can't afford multi-year campaigns. #SaveUsFromSlog is a nonpartisan, good-government reform that would benefit democracy regardless of which party's candidates are running.",
+      "No. The campaign slog affects candidates and voters across the political spectrum. All minor, medium, and major parties suffer from exhaustion, divided attention among officeholders, and the filtering out of potential candidates who can't afford multi-year campaigns. #SaveUsFromSlog is a nonpartisan, good-government reform that would benefit republican democracy regardless of which party's candidates are running.",
   },
   {
     question: "How does this compare to the British model?",
