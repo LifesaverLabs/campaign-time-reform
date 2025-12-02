@@ -24,8 +24,8 @@ export function FirstAmendmentSection() {
             How It Respects the First Amendment
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            This reform focuses on <strong>administrative gating</strong>, not speech bans. 
-            Your right to speak is absolute. When the government recognizes your campaign is not.
+            This reform focuses on <strong>administrative gating</strong>, not speech bans. Your right to speak is
+            absolute. When the government recognizes your campaign is not.
           </p>
         </motion.div>
 
@@ -70,19 +70,27 @@ export function FirstAmendmentSection() {
               <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <span className="text-accent mt-1">→</span>
-                  <span>FEC only accepts candidate registrations during Gestation Season</span>
+                  <span>
+                    FEC and matching State equivalents only accept candidate registrations during Gestation Season
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-accent mt-1">→</span>
-                  <span>Pre-season campaigners must label themselves clearly</span>
+                  <span>
+                    Pre-season campaigners must label themselves clearly until Gestation Season as unsanctioned and
+                    unregistered
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-accent mt-1">→</span>
-                  <span>Formal campaign status withheld until the window opens</span>
+                  <span>Formal campaign allowance status withheld until the window opens</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-accent mt-1">→</span>
-                  <span>Public reminded that early actors are "unsanctioned"</span>
+                  <span>
+                    Public reminded by all of us that early actors and "1st Amendment false starts" are "unsanctioned
+                    and unregistered"
+                  </span>
                 </li>
               </ul>
             </div>
@@ -95,10 +103,8 @@ export function FirstAmendmentSection() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="card-elevated"
           >
-            <h3 className="font-display text-xl font-semibold text-foreground mb-6">
-              The Administrative Approach
-            </h3>
-            
+            <h3 className="font-display text-xl font-semibold text-foreground mb-6">The Administrative Approach</h3>
+
             <div className="space-y-6">
               <div className="flex items-start gap-4">
                 <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">
@@ -107,9 +113,10 @@ export function FirstAmendmentSection() {
                 <div>
                   <h4 className="font-semibold text-foreground mb-1">Filing Windows</h4>
                   <p className="text-muted-foreground">
-                    The Federal Election Commission would refuse to accept candidate registrations 
-                    for President before the 40-week Gestation Season begins. States mirror this 
-                    with their own filing deadlines.
+                    The Federal Election Commission would refuse to accept candidate registrations for President before
+                    the 40-week Gestation Season begins. States mirror this for all state elections including US House
+                    and Senate seats with their own filing deadlines linked to the significantly more compact 10%
+                    gestation window heuristic stricture, or, as decided, the Gestation Limit.
                   </p>
                 </div>
               </div>
@@ -121,8 +128,9 @@ export function FirstAmendmentSection() {
                 <div>
                   <h4 className="font-semibold text-foreground mb-1">Clear Labeling</h4>
                   <p className="text-muted-foreground">
-                    Any person trying to campaign before the official window must describe themselves 
-                    in all official appearances and materials as an <strong>"unsanctioned and unregistered candidate."</strong>
+                    Any person or group trying to campaign before the official window must describe themselves in all
+                    unofficial or official appearances and materials as an{" "}
+                    <strong>"unsanctioned and unregistered" candidate or candidate group.</strong>
                   </p>
                 </div>
               </div>
@@ -134,8 +142,8 @@ export function FirstAmendmentSection() {
                 <div>
                   <h4 className="font-semibold text-foreground mb-1">Public Awareness</h4>
                   <p className="text-muted-foreground">
-                    The People and the press are reminded that these early actors are pressing their luck 
-                    outside the formal season and should be evaluated as such.
+                    The People and the press are reminded that these early actors are pressing their luck outside the
+                    formal season and should be evaluated as such.
                   </p>
                 </div>
               </div>
@@ -144,9 +152,9 @@ export function FirstAmendmentSection() {
             <div className="mt-8 p-4 rounded-lg bg-accent/5 border border-accent/20 flex items-start gap-3">
               <AlertCircle className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
               <p className="text-sm text-muted-foreground">
-                <strong className="text-foreground">The key insight:</strong> We don't outlaw speech, 
-                but we withhold legal recognition and formal campaign status until the Gestation Season starts. 
-                This shifts norms without silencing anyone.
+                <strong className="text-foreground">The key insight:</strong> We don't outlaw speech, but we withhold
+                legal recognition and formal campaign status until the Gestation Season starts. This shifts norms
+                without silencing anyone.
               </p>
             </div>
           </motion.div>
