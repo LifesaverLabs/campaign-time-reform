@@ -190,6 +190,40 @@ export function EvidenceSection() {
               between governing and campaigning for well over a year.
             </p>
           </div>
+
+          {/* Phillips Rule Cautionary Note */}
+          <div className="mt-8 p-6 bg-accent/10 border-2 border-accent/30 rounded-xl">
+            <h4 className="font-display text-lg font-bold text-accent mb-3 flex items-center gap-2">
+              ⚠️ The Phillips Rule: No Incumbency Pass on Primary Debate
+            </h4>
+            <div className="space-y-4 text-sm text-foreground/90">
+              <p>
+                <strong className="text-foreground">A critical note:</strong> There was no Democratic Primary Presidential Debate in 2024. 
+                Dean Phillips' honorable challenge was unconscionably blocked from face-to-face debate with Joseph Biden by the Biden 
+                White House team—and by the public's and the press's willingness to accept, accede, or acquiesce to that bully pulpit 
+                power dynamic. Phillips was dismissed as quixotically "tilting against windmills," without Us All gathering fierce, 
+                unremitting, crushing pressure on Biden's team and the Democratic Party to comply with Presidential/Precedential primary debate norms.
+              </p>
+              <p>
+                Donald Trump did the same in the Republican primary, dodging, weaving, and avoiding direct head-to-head debate with any 
+                of his primary challengers—holding himself unimpeachable above the democratic process.
+              </p>
+              <p className="font-semibold text-foreground">
+                We must learn from this as a People: <em>No one should ever get an "Incumbency⁵ Pass" on Presidential or Precedential 
+                Primary debate.</em> All incumbents must stand to be impeached—or at least impeachable—in open debate in the free 
+                marketplace of ideas.
+              </p>
+              <p>
+                Let's call this <strong className="text-accent">The Phillips Rule</strong>: campaign feasibility should drop to zero 
+                public support if candidates avoid debate with their calmpetition. Debate doesn't have to be adversarial or 
+                hyperadversarial—it can be highly collaborative, complimentary, and issue-focused, as demonstrated in the principled 
+                character of the Vance-Walz 2024 Vice Presidential Debate.
+              </p>
+              <p className="text-muted-foreground italic">
+                Make the Phillips Rule ironclad. Democracy demands it.
+              </p>
+            </div>
+          </div>
         </motion.div>
       </div>
     </section>
