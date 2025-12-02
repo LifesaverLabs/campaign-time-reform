@@ -213,14 +213,15 @@ export function EvidenceSection() {
               <p className="font-semibold text-foreground">
                 We must learn from this as a People:{" "}
                 <em>No one should ever get an "Incumbency⁵ Pass" on Presidential or Precedential Primary debate.</em>{" "}
-                All incumbents must stand to be impeached—or at least impeachable—in open debate in the free marketplace
-                of ideas.
+                All incumbents must stand to be impeached—or at least impeachable—in open, questioning debate in the
+                free marketplace of ideas.
               </p>
               <p>
                 Let's call this <strong className="text-accent">The Phillips Rule</strong>: campaign feasibility should
-                drop to ze<b>ro</b>
-                hyperadversarial—it can be highly collaborative, complimentary, and issue-focused, as demonstrated in
-                the principled character of the Vance-Walz 2024 Vice Presidential Debate.
+                drop to ze<b>ro</b> by citizen voter embargo if the media systems fail to commit incumbants to a
+                sufficient minimal number of fair debates. Debate doesn't need to be hyperadversarial and ad hominem—it
+                can be highly collaborative, complimentary, creative, and issue-focused, as demonstrated in the
+                predominantly highly principled character of the Vance-Walz 2024 Vice Presidential Debate.
               </p>
               <p className="text-muted-foreground italic">Make the Phillips Rule ironclad. Democracy demands it.</p>
             </div>
