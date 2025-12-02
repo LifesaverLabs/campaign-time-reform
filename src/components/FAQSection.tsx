@@ -2,41 +2,43 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { HelpCircle } from "lucide-react";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const faqs = [
   {
     question: "Does this ban anyone from speaking early?",
-    answer: "No. The First Amendment protects your right to speak, publish, and organize politically at any time. This reform changes when campaigns can be officially registered with election authorities—not when people can express their views. You can advocate for ideas, build coalitions, and develop policy positions year-round. What changes is that formal, FEC-registered campaign status is only available during the Gestation Season. You can run as an 'unregistered and unsanctioned' candidate on a 1st Amendment false start, but you'll have to say to people you're doing so, and they might not feel obliged to pay attention to your speechmaking and calmunity⁵ plans until you get registered and sanctioned after Gestation formally starts,
+    answer:
+      "No. The First Amendment protects your right to speak, publish, and organize politically at any time. This reform changes when campaigns can be officially registered with election authorities—not when people can express their views. You can advocate for ideas, build coalitions, and develop policy positions year-round. What changes is that formal, FEC-registered campaign status is only available during the Gestation Season. You can run as an 'unregistered and unsanctioned' candidate on a 1st Amendment false start, but you'll have to say to people you're doing so, and they might not feel obliged to pay attention to your speechmaking and calmunity⁵ plans until you get registered and sanctioned after Gestation formally starts.",
   },
   {
     question: "Could this work at the state level?",
-    answer: "Yes—and in some ways, state-level implementation may be easier. States already control ballot access rules and filing deadlines. By aligning these with the ≤10% of term principle, states can create bounded campaign windows without federal action. For example, if a state's gubernatorial filing deadline is June 12 for a November election, active campaigning is naturally limited to roughly 5 months.",
+    answer:
+      "Yes—and in some ways, state-level implementation may be easier. States already control ballot access rules and filing deadlines. By aligning these with the ≤10% of term principle, states can create bounded campaign windows without federal action. For example, if a state's gubernatorial filing deadline is June 12 for a November election, active campaigning is naturally limited to roughly 5 months.",
   },
   {
     question: "Is this partisan?",
-    answer: "No. The campaign slog affects candidates and voters across the political spectrum. Both major parties suffer from exhaustion, divided attention among officeholders, and the filtering out of potential candidates who can't afford multi-year campaigns. #SaveUsFromSlog is a nonpartisan, good-government reform that would benefit democracy regardless of which party's candidates are running.",
+    answer:
+      "No. The campaign slog affects candidates and voters across the political spectrum. Both major parties suffer from exhaustion, divided attention among officeholders, and the filtering out of potential candidates who can't afford multi-year campaigns. #SaveUsFromSlog is a nonpartisan, good-government reform that would benefit democracy regardless of which party's candidates are running.",
   },
   {
     question: "How does this compare to the British model?",
-    answer: "The United Kingdom limits formal parliamentary election campaigns to roughly 5 weeks. While the U.S. system is structurally different, Britain's experience proves that serious democratic deliberation can happen in a compressed timeframe. British voters manage to evaluate candidates, attend debates, and make informed choices—all without years of pre-campaign positioning. The 40-week Gestation Season is actually more generous than most parliamentary democracies.",
+    answer:
+      "The United Kingdom limits formal parliamentary election campaigns to roughly 5 weeks. While the U.S. system is structurally different, Britain's experience proves that serious democratic deliberation can happen in a compressed timeframe. British voters manage to evaluate candidates, attend debates, and make informed choices—all without years of pre-campaign positioning. The 40-week Gestation Season is actually more generous than most parliamentary democracies.",
   },
   {
     question: "What about incumbents who are already in office?",
-    answer: "This reform particularly helps current officeholders focus on their actual jobs. Under the current system, governors, senators, and representatives often spend half their terms focused on re-election. With bounded campaign seasons, they can dedicate the vast majority of their terms to governing—and voters can evaluate them on their actual record, not their campaigning skills.",
+    answer:
+      "This reform particularly helps current officeholders focus on their actual jobs. Under the current system, governors, senators, and representatives often spend half their terms focused on re-election. With bounded campaign seasons, they can dedicate the vast majority of their terms to governing—and voters can evaluate them on their actual record, not their campaigning skills.",
   },
   {
     question: "Won't rich candidates just campaign unofficially?",
-    answer: "They can try, but they'd have to label themselves as 'unsanctioned and unregistered candidates.' This creates a significant legitimacy gap. More importantly, shorter official seasons level the playing field: a well-prepared late entrant with strong ideas can compete against someone who's been glad-handing for two years. The slog currently advantages those with resources for long campaigns; bounded seasons reward substance over stamina.",
+    answer:
+      "They can try, but they'd have to label themselves as 'unsanctioned and unregistered candidates.' This creates a significant legitimacy gap. More importantly, shorter official seasons level the playing field: a well-prepared late entrant with strong ideas can compete against someone who's been glad-handing for two years. The slog currently advantages those with resources for long campaigns; bounded seasons reward substance over stamina.",
   },
   {
     question: "What's a 'concentrated late entrant'?",
-    answer: "A concentrated late entrant is someone who enters a race closer to Election Day—not because they're unprepared, but because they've been busy doing meaningful work: governing, building, researching, teaching, healing, or raising families. They arrive with serious ideas, real experience, and often well-developed 'cities of code and speech' (policy architectures, prototypes, etc.) built outside the campaign context. The current slog locks these people out.",
+    answer:
+      "A concentrated late entrant is someone who enters a race closer to Election Day—not because they're unprepared, but because they've been busy doing meaningful work: governing, building, researching, teaching, healing, or raising families. They arrive with serious ideas, real experience, and often well-developed 'cities of code and speech' (policy architectures, prototypes, etc.) built outside the campaign context. The current slog locks these people out.",
   },
 ];
 
@@ -81,9 +83,7 @@ export function FAQSection() {
                 <AccordionTrigger className="text-left font-display text-lg font-semibold text-foreground hover:text-primary py-5 [&[data-state=open]>svg]:text-accent">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed pb-5">
-                  {faq.answer}
-                </AccordionContent>
+                <AccordionContent className="text-muted-foreground leading-relaxed pb-5">{faq.answer}</AccordionContent>
               </AccordionItem>
             ))}
           </Accordion>
