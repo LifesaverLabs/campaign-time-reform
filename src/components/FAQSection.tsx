@@ -40,6 +40,11 @@ const faqs = [
     answer:
       "A concentrated late entrant is someone who enters a race closer to Election Day—not because they're unprepared, but because they've been busy doing meaningful work: governing, building, researching, teaching, healing, or raising families. They arrive with serious ideas, real experience, and often well-developed 'cities of code and speech' (policy architectures, prototypes, etc.) built outside the campaign context. The current slog locks these people out.",
   },
+  {
+    question: "Will this make calmunity⁵ campaigns less forbiddingly expensive to enter?",
+    answer:
+      "We sure hope so—but bounded seasons alone won't fully solve campaign finance. More law is needed to shift the equilibrium of campaign costs: less steric hindrance from incumbent advantages, fewer exhausting fundraising marathons, lower transaction costs, and genuinely affordable paths to running a calmpleat winning campaign. Lawrence Lessig has dedicated much of his career to campaign finance reform and deserves to be launched into office—even briefly—or delegated real authority to reframe these fundamentals. Meanwhile, Lifesaver Labs holds a principled goal of demonstrating that a Precedential Campaign can be run successfully⁵ on only $18,000 USD (inflation-adjusted) in seed funds, supplemented by calmunity⁵ small-dollar donations capped at $36 (inflation-adjusted). The premise: well-framed ideas, promising original plans, authentic public and personal character, and adaptive, good, and true policy premortem collections attract their own organic support—without needing to pay for paid advertising. If bounded seasons reduce the slog, they also reduce the burn rate, making this vision more achievable for all kinds of changemakers.",
+  },
 ];
 
 export function FAQSection() {
