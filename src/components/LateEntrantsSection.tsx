@@ -35,7 +35,7 @@ export function LateEntrantsSection() {
             Concentrated Late Entrants
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Multi-year campaign slogs lock out entire categories of potential leaders—people who have been 
+            Multi-year campaign slogs lock out entire categories of potential leaders—people who have been
             <strong> too busy doing the work</strong> to spend years on a campaign treadmill.
           </p>
         </motion.div>
@@ -78,11 +78,11 @@ export function LateEntrantsSection() {
               Consider: Ethics-Driven Journalists
             </h4>
             <p className="text-muted-foreground leading-relaxed">
-              Journalists tend to be exceptionally well-informed on public questions and quite creative, 
-              but cash-flow-constrained and unable to sacrifice two years of labor time on a hope and a prayer. 
-              This applies internationally too—in places like Mexico, where ethics-driven journalists, if given 
-              an opening to campaign under terms they can afford, tend to be extremely brave anticorruption 
-              campaigners who could probably do an amazing job confronting and dismantling organized crime.
+              Journalists tend to be exceptionally well-informed on public questions and quite creative, but
+              cash-flow-constrained and unable to sacrifice two years of labor time on a hope and a prayer. This applies
+              internationally too—in places like Mexico, where ethics-driven journalists, if given an opening to
+              campaign under terms they can afford, tend to be extremely brave anticorruption campaigners who could
+              probably do an amazing job confronting and dismantling organized crime.
             </p>
           </div>
         </motion.div>
@@ -95,19 +95,17 @@ export function LateEntrantsSection() {
           className="max-w-4xl mx-auto mb-12"
         >
           <div className="card-elevated">
-            <h3 className="font-display text-xl font-semibold text-foreground mb-4">
-              "Cities of Code and Speech"
-            </h3>
+            <h3 className="font-display text-xl font-semibold text-foreground mb-4">"Cities of Code and Speech"</h3>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Shorter, bounded campaign windows make room for candidates who have been busy 
-              <strong className="text-foreground"> doing the work</strong>—governing, building, coding, teaching, healing—and 
-              teams that show up with well-developed policy architectures, prototypes, and simulations 
-              built largely outside campaign season.
+              Shorter, bounded campaign windows make room for candidates who have been busy
+              <strong className="text-foreground"> doing the work</strong>—governing, building, coding, teaching,
+              healing—and teams that show up with well-developed policy architectures, prototypes, and simulations built
+              largely outside campaign season.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              The result is a self-reinforcing duopoly: only those already inside the professional political class, 
-              or those with structures willing to let them shirk their main job for years, can realistically compete. 
-              The slog becomes not just a habit but a <strong className="text-foreground">gatekeeping device</strong> that 
+              The result is a self-reinforcing duopoly: only those already inside the professional political class, or
+              those with structures willing to let them shirk their main job for years, can realistically compete. The
+              slog becomes not just a habit but a <strong className="text-foreground">gatekeeping device</strong> that
               blocks "concentrated late entrants" who might otherwise offer better ideas and better work.
             </p>
           </div>
@@ -122,8 +120,9 @@ export function LateEntrantsSection() {
         >
           <div className="inline-block p-8 md:p-12 rounded-2xl bg-primary text-primary-foreground max-w-3xl">
             <blockquote className="font-display text-xl md:text-2xl lg:text-3xl font-semibold leading-relaxed">
-              "We want more of the world's 3,000,000+ creative civic minds to be able to enter the arena 
-              without burning years on a campaign treadmill."
+              "We want more of the nation's 3,000,000+ very⁵most effective civic minds to be able to enter the arena
+              without burning precious years on a campaign treadmill, and greatly expand our count of very⁵most creative
+              and effective civics."
             </blockquote>
           </div>
         </motion.div>
