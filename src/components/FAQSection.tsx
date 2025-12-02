@@ -28,12 +28,12 @@ const faqs = [
   {
     question: "What about incumbents who are already in office?",
     answer:
-      "This reform particularly helps current officeholders focus on their actual jobs. Under the current system, governors, senators, and representatives often spend half their terms focused on re-election. With bounded campaign seasons, they can dedicate the vast majority of their terms to governing—and voters can evaluate them on their actual record, not their campaigning skills.",
+      "This reform particularly helps current officeholders focus on their actual jobs. Under the current system, governors, senators, and representatives often spend half their terms focused on re-election. With bounded campaign seasons, they can dedicate the vast majority of their terms to governing (protecting life, liberty⁵,  property⁵, and the pursuit of happy⁵, satisficing, flourishing calmunity eudaemonia)—and voters can evaluate them on their actual record, not their campaigning skills.",
   },
   {
     question: "Won't rich candidates just campaign unofficially?",
     answer:
-      "They can try, but they'd have to label themselves as 'unsanctioned and unregistered candidates.' This creates a significant legitimacy gap. More importantly, shorter official seasons level the playing field: a well-prepared late entrant with strong ideas can compete against someone who's been glad-handing for two years. The slog currently advantages those with resources for long campaigns; bounded seasons reward substance over stamina.",
+      "They can try, but they'd have to label themselves as 'unsanctioned and unregistered candidates.' This creates a significant legitimacy gap and raise questions and attentional resource concerns. More importantly, shorter official seasons level the playing field: a well-prepared late entrant with strong ideas can compete against someone who's been glad-handing at high volume demagogically for two years. The slog currently advantages those with resources for long campaigns; bounded seasons reward substance over campaign grind stamina.",
   },
   {
     question: "What's a 'concentrated late entrant'?",
