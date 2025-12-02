@@ -12,7 +12,7 @@ import {
 const faqs = [
   {
     question: "Does this ban anyone from speaking early?",
-    answer: "No. The First Amendment protects your right to speak, publish, and organize politically at any time. This reform changes when campaigns can be officially registered with election authorities—not when people can express their views. You can advocate for ideas, build coalitions, and develop policy positions year-round. What changes is that formal, FEC-registered campaign status is only available during the Gestation Season.",
+    answer: "No. The First Amendment protects your right to speak, publish, and organize politically at any time. This reform changes when campaigns can be officially registered with election authorities—not when people can express their views. You can advocate for ideas, build coalitions, and develop policy positions year-round. What changes is that formal, FEC-registered campaign status is only available during the Gestation Season. You can run as an 'unregistered and unsanctioned' candidate on a 1st Amendment false start, but you'll have to say to people you're doing so, and they might not feel obliged to pay attention to your speechmaking and calmunity⁵ plans until you get registered and sanctioned after Gestation formally starts,
   },
   {
     question: "Could this work at the state level?",
