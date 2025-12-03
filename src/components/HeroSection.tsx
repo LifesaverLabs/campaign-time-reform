@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Clock, Baby, DoorOpen } from "lucide-react";
-import logo from "@/assets/save-us-from-slog-logo.png";
+import logo from "@/assets/save-us-from-slog-logo.webp";
 
 export function HeroSection() {
   return (
@@ -51,7 +51,7 @@ export function HeroSection() {
             <img 
               src={logo} 
               alt="Save Us From Slog - A fist breaking free from an anchor and chains, with a golden phoenix rising" 
-              className="w-48 sm:w-56 md:w-64 mx-auto"
+              className="w-72 sm:w-96 md:w-[28rem] lg:w-[32rem] mx-auto"
             />
           </motion.div>
 
