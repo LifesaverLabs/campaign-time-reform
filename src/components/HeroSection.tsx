@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Clock, Baby, DoorOpen } from "lucide-react";
+import logo from "@/assets/save-us-from-slog-logo.png";
 
 export function HeroSection() {
   return (
@@ -42,9 +43,22 @@ export function HeroSection() {
       <div className="section-container relative z-10 py-24 md:py-32">
         <div className="max-w-4xl mx-auto text-center">
           <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8 }}
+            className="mb-6"
+          >
+            <img 
+              src={logo} 
+              alt="Save Us From Slog - A fist breaking free from an anchor and chains, with a golden phoenix rising" 
+              className="w-48 sm:w-56 md:w-64 mx-auto"
+            />
+          </motion.div>
+
+          <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.8, delay: 0.1 }}
           >
             <span className="inline-block px-4 py-1.5 mb-6 text-sm font-semibold text-accent bg-accent/10 rounded-full border border-accent/30">
               A Nonpartisan Civic Reform Initiative
