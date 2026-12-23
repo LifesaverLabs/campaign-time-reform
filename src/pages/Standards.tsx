@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Helmet } from "react-helmet-async";
-import { Globe2, Hammer, MessagesSquare, Scale, Scaling, SearchCheck, UserRoundCheck, type LucideIcon } from "lucide-react";
+import { Globe2, Hammer, MessagesSquare, Scale, Scaling, SearchCheck, TrendingUp, UserRoundCheck, type LucideIcon } from "lucide-react";
 import { Footer } from "@/components/Footer";
 import { Navigation } from "@/components/Navigation";
 import { Button } from "@/components/ui/button";
@@ -114,6 +114,52 @@ const groups: StandardsGroup[] = [
       { name: "No test of faith", detail: "The Constitution bars religious tests for office. Voters and the press can hold to the same standard." },
       { name: "Listen before you look", detail: "Publish some answers and plans without names or photos, so that ideas are judged first." },
       { name: "Teach governing early", detail: "Give every child practice in reasoning as a President, a legislator, and a judge." },
+    ],
+  },
+  {
+    id: "careers",
+    icon: TrendingUp,
+    title: "Room to rise, and to return",
+    summary: "Let every girl picture herself in charge, and give parents a fast way back up.",
+    argument: [
+      <>
+        The same profile shapes who can picture themselves running a company. In 2026 women lead{" "}
+        <Source href="https://fortune.com/2026/06/03/how-many-women-are-fortune-500-ceos/">
+          55 of the Fortune 500, or 11%
+        </Source>
+        . That is a record, and it still leaves a young woman with few examples like Mary Barra of General Motors. Examples
+        matter: when some villages in India were led by women for two terms,{" "}
+        <Source href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3394179">
+          girls there aimed higher and caught up with boys in schooling
+        </Source>
+        .
+      </>,
+      <>
+        Careers also turn sideways when children arrive. In the United States, women's earnings{" "}
+        <Source href="https://www.nber.org/reporter/2022number4/child-penalties-and-gender-inequality">
+          fall by about a third relative to men's
+        </Source>{" "}
+        after a first child, and men's barely change. Coming back is hard for anyone. In one experiment, parents who had
+        stayed home{" "}
+        <Source href="https://blogs.lse.ac.uk/usappblog/2018/05/15/stay-at-home-parents-face-a-big-job-market-penalty-when-they-try-to-re-enter-the-workforce">
+          got about a third as many callbacks
+        </Source>{" "}
+        as those who had kept working, whether they were mothers or fathers.
+      </>,
+      <>
+        Many families still presume that if someone stays home until a child starts school, it will be the mother. Among
+        parents who live with a partner,{" "}
+        <Source href="https://www.pewresearch.org/short-reads/2026/12/10/roughly-1-of-us-fathers-living-with-a-partner-are-stay-at-home-dads/">
+          only about 5% of those at home are fathers
+        </Source>
+        . Families should be free to choose either way, and the choice should not cost anyone their future.
+      </>,
+    ],
+    standards: [
+      { name: "A faster elevator back", detail: "Give people returning from caregiving a quick route to the level their talent merits, not a restart at the bottom." },
+      { name: "Do not punish the gap", detail: "Treat years spent raising young children as time spent on important work, in hiring and in elections." },
+      { name: "Presume nothing", detail: "Ask which parent will stay home, if either will. Offer leave to both and expect both to use it." },
+      { name: "Show who is possible", detail: "Put leaders of every background in front of students early and often." },
     ],
   },
   {

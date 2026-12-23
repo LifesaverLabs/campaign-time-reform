@@ -14,6 +14,7 @@ export function StandardsTeaser() {
           <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-muted-foreground">
             <li>Ways for wise people working at small scale to be seen and heard.</li>
             <li>An end to judging who is "viable" by looks, sex, orientation, or faith.</li>
+            <li>A fast way back up for parents who step away to raise children.</li>
             <li>Campaigns that leave people time to build.</li>
             <li>Debates that solve problems, with fresh questions.</li>
             <li>Live fact checking that everyone can see.</li>
