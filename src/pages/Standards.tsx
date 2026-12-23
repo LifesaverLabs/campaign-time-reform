@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Helmet } from "react-helmet-async";
-import { Globe2, Hammer, MessagesSquare, Scale, Scaling, SearchCheck, type LucideIcon } from "lucide-react";
+import { Globe2, Hammer, MessagesSquare, Scale, Scaling, SearchCheck, UserRoundCheck, type LucideIcon } from "lucide-react";
 import { Footer } from "@/components/Footer";
 import { Navigation } from "@/components/Navigation";
 import { Button } from "@/components/ui/button";
@@ -61,6 +61,59 @@ const groups: StandardsGroup[] = [
       { name: "More ways up", detail: "Open routes into office for people from every field, not mainly from law." },
       { name: "Respect every scale", detail: "Some people are best at nanoscale, some at microscale, milliscale, or macroscale, and some across several. A country needs all of them." },
       { name: "A human layer, with limits", detail: "Coordinate across countries on problems that affect anyone, anywhere, and leave largely harmless domestic cultures alone." },
+    ],
+  },
+  {
+    id: "viability",
+    icon: UserRoundCheck,
+    title: "No more viability profiles",
+    summary: "Judge people by how they think and what they build, not by whether they look like past winners.",
+    argument: [
+      "Horse-race coverage has long carried an unspoken profile of who is viable. It weighs height, looks, charisma, sex, gender, orientation, family name, and faith. None of these tell us how well a person would govern, and none should decide a vote.",
+      <>
+        Yet they do matter to voters. Snap judgments of candidates' faces{" "}
+        <Source href="https://collaborate.princeton.edu/en/publications/psychology-inferences-of-competence-from-faces-predict-election-o/">
+          predicted about 69% of the 2004 Senate races
+        </Source>
+        . Taller presidential candidates{" "}
+        <Source href="https://research.vu.nl/en/publications/tall-claims-sense-and-nonsense-about-the-importance-of-height-of-/">
+          have won more of the popular vote
+        </Source>
+        , though they were not clearly more likely to win office. Women are often judged on how young or attractive they
+        look, which should be a non-issue.
+      </>,
+      <>
+        Faith has been treated the same way. In 1960 many people{" "}
+        <Source href="https://jfklibrary.org/JFK/JFK-in-History/JFK-and-Religion.aspx">
+          openly questioned whether a Catholic could be President
+        </Source>
+        . John F. Kennedy got through, but youth, charisma, and family position may well have helped, and nobody should
+        need them to overcome a prejudice. In 2012, attitudes toward Mormons{" "}
+        <Source href="https://www.cambridge.org/core/journals/politics-and-religion/article/abs/attitudes-toward-mormons-and-voter-behavior-in-the-2012-presidential-election/DBB90AD6A35130FDC9D96ED78024493B">
+          had a small effect on turnout and votes
+        </Source>
+        , though not enough to decide the election. In 2024, only{" "}
+        <Source href="https://news.gallup.com/poll/609344/felonies-old-age-heavily-count-against-candidates.aspx">
+          71% of Americans said they would vote for a Muslim, and 60% for an atheist
+        </Source>
+        . A Baha'i, a Zoroastrian, or a Latter-day Saint should have the same chance as anyone else.
+      </>,
+      <>
+        The profile also feeds itself. In 2020, voters who thought a woman would be harder to elect{" "}
+        <Source href="https://news.stanford.edu/stories/2022/02/groupthink-gone-wrong-assumptions-electability-undermine-women-political-candidates">
+          often switched to a man, even when they preferred a woman
+        </Source>
+        . Guessing at other people's prejudice became a way of acting on it.
+      </>,
+      "Every child should be able to imagine serving in any of the three branches of government, and to think through its hardest questions: when to rely on influence or education, when force is justified in rare cases, and how to protect everyone's liberties along the way.",
+    ],
+    standards: [
+      { name: "Retire the word \"viable\"", detail: "Ask whether someone would govern well, not whether other people would vote for them." },
+      { name: "Vote your own judgment", detail: "Do not pass over the person you prefer because you expect others to be biased." },
+      { name: "Leave bodies out of it", detail: "Do not cover or debate a candidate's height, looks, or apparent age." },
+      { name: "No test of faith", detail: "The Constitution bars religious tests for office. Voters and the press can hold to the same standard." },
+      { name: "Listen before you look", detail: "Publish some answers and plans without names or photos, so that ideas are judged first." },
+      { name: "Teach governing early", detail: "Give every child practice in reasoning as a President, a legislator, and a judge." },
     ],
   },
   {
@@ -231,7 +284,7 @@ const Standards = () => {
         <nav aria-label="On this page" className="section-container pt-10">
           <ul className="grid gap-4 sm:grid-cols-2">
             {groups.map(({ id, icon: Icon, title, summary }) => (
-              <li key={id}>
+              <li key={id} className="sm:last:odd:col-span-2">
                 <a
                   href={`#${id}`}
                   className="flex h-full gap-4 rounded-xl border border-border bg-card p-5 transition-colors hover:border-accent"
