@@ -19,7 +19,7 @@ interface StandardsGroup {
   standards: Standard[];
 }
 
-const CONTACT = "team@lifesaverlabs.us";
+const CONTACT = "team@lifesaverlabs.org";
 
 const groups: StandardsGroup[] = [
   {
