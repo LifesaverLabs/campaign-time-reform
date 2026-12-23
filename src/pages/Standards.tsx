@@ -105,6 +105,30 @@ const groups: StandardsGroup[] = [
         </Source>
         . Guessing at other people's prejudice became a way of acting on it.
       </>,
+      <>
+        Contempt can shrink a candidate just as a profile does. In a 2012 debate Mitt Romney described looking for women
+        to serve in the Massachusetts cabinet:{" "}
+        <Source href="https://www.presidency.ucsb.edu/documents/presidential-debate-hempstead-new-york">
+          "I went to a number of women's groups and said, can you help us find folks? And they brought us whole binders
+          full of women."
+        </Source>{" "}
+        The binders were real, and{" "}
+        <Source href="https://www.npr.org/transcripts/523631697">held résumés and cover letters</Source>. The wording was
+        clumsy at most, yet{" "}
+        <Source href="https://www.bostonglobe.com/news/politics/2012/10/17/binders-women-how-presidential-debate-played-online/NU6cvPafomPseefFtGbNsN/story.html">
+          a parody account had more than 12,000 followers before the debate ended
+        </Source>
+        .
+      </>,
+      <>
+        There were fair questions to ask instead. The women's coalition behind the binders{" "}
+        <Source href="https://www.cbsnews.com/news/fact-checking-romneys-binders-full-of-women-claim">
+          said it had approached both campaigns before the election
+        </Source>
+        , so the idea was not Romney's alone. By the same account, women's share of senior appointees rose from about 30%
+        before that election to 42% in 2004, then fell to 25% of new appointments from 2004 to 2006. That record deserved
+        the airtime. One joke was enough.
+      </>,
       "Every child should be able to imagine serving in any of the three branches of government, and to think through its hardest questions: when to rely on influence or education, when force is justified in rare cases, and how to protect everyone's liberties along the way.",
     ],
     standards: [
@@ -112,6 +136,7 @@ const groups: StandardsGroup[] = [
       { name: "Vote your own judgment", detail: "Do not pass over the person you prefer because you expect others to be biased." },
       { name: "Leave bodies out of it", detail: "Do not cover or debate a candidate's height, looks, or apparent age." },
       { name: "No test of faith", detail: "The Constitution bars religious tests for office. Voters and the press can hold to the same standard." },
+      { name: "One joke, then the record", detail: "Question what a candidate did. Do not let a clumsy phrase stand in for it." },
       { name: "Listen before you look", detail: "Publish some answers and plans without names or photos, so that ideas are judged first." },
       { name: "Teach governing early", detail: "Give every child practice in reasoning as a President, a legislator, and a judge." },
     ],
