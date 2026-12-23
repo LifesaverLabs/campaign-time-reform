@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Helmet } from "react-helmet-async";
 import { Globe2, Hammer, MessagesSquare, Scaling, SearchCheck, type LucideIcon } from "lucide-react";
 import { Footer } from "@/components/Footer";
@@ -15,11 +16,22 @@ interface StandardsGroup {
   icon: LucideIcon;
   title: string;
   summary: string;
-  argument: string[];
+  argument: ReactNode[];
   standards: Standard[];
 }
 
 const CONTACT = "team@lifesaverlabs.org";
+
+const Source = ({ href, children }: { href: string; children: ReactNode }) => (
+  <a
+    href={href}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-primary underline underline-offset-2 hover:no-underline"
+  >
+    {children}
+  </a>
+);
 
 const groups: StandardsGroup[] = [
   {
@@ -29,7 +41,16 @@ const groups: StandardsGroup[] = [
     summary: "Wise people are everywhere, working at small scale. The slog keeps them from being seen at a larger one.",
     argument: [
       "In every country there are people with a gift for sensing the general will and thinking through hard problems. Most of them work at nanoscale, in their own choices and habits, or at microscale, among family, friends, and neighbors. Few ever reach macroscale, where a whole country is shaped, because the slog stands between them and a fair evaluation.",
-      "Think of the people who give TED Talks. Many are strikingly wise about a system or a topic, yet the routes into office are few and narrow, crowded with lawyers climbing a greasy pole. Even a law professor like Lawrence Lessig seems to have taken on the slog only because there was no other way. People like that should have ways to be understood and heard without it.",
+      <>
+        Think of the people who give TED Talks. Many are strikingly wise about a system or a topic, yet the routes into
+        office are few and narrow, crowded with lawyers climbing a greasy pole. Even a law professor like Lawrence Lessig
+        took on the slog only because there was no other way. In 2015 Lessig{" "}
+        <Source href="https://www.democracynow.org/2015/8/24/we_need_to_fix_our_democracy">
+          planned to enter the race only if
+        </Source>{" "}
+        the leading candidates had not put fixing democracy first. People like that should have ways to be understood and
+        heard without the slog.
+      </>,
       "The small scales matter in their own right too. The habits we choose, and the ones we decline, ripple out through our partners, families, friends, and communities.",
       "There is also a scale beyond the country. Some concerns belong to all of us as human beings, and they need coordination between countries. Decisions there have gone unmade for a long time, and the result is lasting, serious tragedies of the commons. We need a human layer for problems that affect anyone, anywhere.",
       "That layer must not become a different kind of tragedy: a universal law that runs roughshod over domestic cultures that are, on the whole, harmless.",
@@ -50,6 +71,26 @@ const groups: StandardsGroup[] = [
     argument: [
       "Whether people volunteer for high office, are drafted, or are chosen some other way, getting there should not wear them out. A slog that pulls them away from important work costs the public the very thing it needs from them.",
       "Take the idea that a candidate has to visit every state. Travel can show that someone cares. But if we want the fastest and highest-quality work a person can do, they are better off staying in one place and building for the public good than giving the same speech to one crowd after another.",
+      <>
+        Money can also keep a problem from being solved. In 1954 the cigarette companies published a promise to smokers,
+        and{" "}
+        <Source href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1766060">researchers found they did not keep it</Source>.
+        The Food and Drug Administration{" "}
+        <Source href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2709428">gained authority over tobacco only in 2009</Source>
+        . Smoking and secondhand smoke still cause{" "}
+        <Source href="https://www.cdc.gov/tobacco/about/index.html">more than 480,000 deaths a year</Source> in the
+        United States.
+      </>,
+      <>
+        Studies disagree on how far tobacco donations sway Congress.{" "}
+        <Source href="https://doi.org/10.1016/j.amepre.2004.08.014">One</Source> found a link with votes even after
+        accounting for party and state, while{" "}
+        <Source href="https://ideas.repec.org/a/cup/buspol/v6y2004i03p1-26_00.html">another</Source> found that ideology
+        mattered more. The companies also{" "}
+        <Source href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3740007">built coalitions around other causes</Source>, such
+        as lower taxes and smaller government. When elections turn on issues like those, a deadly problem can wait for
+        decades.
+      </>,
     ],
     standards: [
       { name: "A short season", detail: "Active campaigning takes no more than about 10% of a term, and never more than 40 weeks." },
@@ -57,6 +98,10 @@ const groups: StandardsGroup[] = [
       {
         name: "Work before show",
         detail: "At least 80% of public time goes to plans, prototypes, budgets, and measurable progress. At most 20% goes to rallies and personality media.",
+      },
+      {
+        name: "Money in the open",
+        detail: "Disclose quickly who pays for a campaign, and who pays for the groups that campaign alongside it.",
       },
       { name: "Less repetition", detail: "Find ways to build a movement that do not depend on repeating a stump speech." },
     ],
@@ -187,8 +232,8 @@ const Standards = () => {
                 <h2 id={`${id}-title`} className="font-display text-3xl font-bold text-foreground">
                   {title}
                 </h2>
-                {argument.map((paragraph) => (
-                  <p key={paragraph} className="mt-4 text-lg leading-relaxed text-muted-foreground">
+                {argument.map((paragraph, index) => (
+                  <p key={index} className="mt-4 text-lg leading-relaxed text-muted-foreground">
                     {paragraph}
                   </p>
                 ))}
