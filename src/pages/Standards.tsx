@@ -31,12 +31,15 @@ const groups: StandardsGroup[] = [
       "In every country there are people with a gift for sensing the general will and thinking through hard problems. Most of them work at nanoscale, in their own choices and habits, or at microscale, among family, friends, and neighbors. Few ever reach macroscale, where a whole country is shaped, because the slog stands between them and a fair evaluation.",
       "Think of the people who give TED Talks. Many are strikingly wise about a system or a topic, yet the routes into office are few and narrow, crowded with lawyers climbing a greasy pole. Even a law professor like Lawrence Lessig seems to have taken on the slog only because there was no other way. People like that should have ways to be understood and heard without it.",
       "The small scales matter in their own right too. The habits we choose, and the ones we decline, ripple out through our partners, families, friends, and communities.",
+      "There is also a scale beyond the country. Some concerns belong to all of us as human beings, and they need coordination between countries. Decisions there have gone unmade for a long time, and the result is lasting, serious tragedies of the commons. We need a human layer for problems that affect anyone, anywhere.",
+      "That layer must not become a different kind of tragedy: a universal law that runs roughshod over domestic cultures that are, on the whole, harmless.",
     ],
     standards: [
       { name: "A path for people who cannot stand the slog", detail: "Create a clear, streamlined way to be evaluated that does not require years of campaigning." },
       { name: "Judge the thinking", detail: "Weigh how someone reasons and what they have built, not how well known or well funded they are." },
       { name: "More ways up", detail: "Open routes into office for people from every field, not mainly from law." },
       { name: "Respect every scale", detail: "Some people are best at nanoscale, some at microscale, milliscale, or macroscale, and some across several. A country needs all of them." },
+      { name: "A human layer, with limits", detail: "Coordinate across countries on problems that affect anyone, anywhere, and leave largely harmless domestic cultures alone." },
     ],
   },
   {
@@ -123,6 +126,7 @@ const groups: StandardsGroup[] = [
 
 const openQuestions = [
   "How do we find and fairly evaluate people whose best work has only been seen at small scale?",
+  "How serious must a harm be before the human layer should act on it, and who decides?",
   "Who checks the facts, and how do we know the checkers are fair?",
   "How do we find questions a speaker has not heard, without screening out hard ones?",
   "Which of these standards should be law, and which should be promises that candidates make?",
