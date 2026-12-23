@@ -4,15 +4,21 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
-  { href: "#problem", label: "The Problem" },
-  { href: "#evidence", label: "Evidence" },
-  { href: "#solution", label: "Solution" },
-  { href: "#first-amendment", label: "First Amendment" },
-  { href: "#late-entrants", label: "Late Entrants" },
-  { href: "#faq", label: "FAQ" },
+  { href: "/#problem", label: "The Problem" },
+  { href: "/#evidence", label: "Evidence" },
+  { href: "/#solution", label: "Solution" },
+  { href: "/#first-amendment", label: "First Amendment" },
+  { href: "/#late-entrants", label: "Late Entrants" },
+  { href: "/standards", label: "Standards" },
+  { href: "/#faq", label: "FAQ" },
 ];
 
-export function Navigation() {
+interface NavigationProps {
+  /** Always show the bar's background, for pages without a dark hero behind it. */
+  solid?: boolean;
+}
+
+export function Navigation({ solid = false }: NavigationProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -26,15 +32,15 @@ export function Navigation() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
+      className={`fixed print:absolute top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        isScrolled || solid
           ? "bg-card/95 backdrop-blur-md shadow-soft border-b border-border"
           : "bg-transparent"
       }`}
     >
       <nav className="section-container">
         <div className="flex h-16 items-center justify-between">
-          <a href="#" className="flex items-center gap-2">
+          <a href="/" className="flex items-center gap-2">
             <span className="font-display text-xl font-bold text-primary">
               #SaveUsFromSlog
             </span>
@@ -55,7 +61,7 @@ export function Navigation() {
 
           <div className="hidden lg:flex items-center gap-3">
             <Button variant="accent" size="sm" asChild>
-              <a href="#get-involved">Get Involved</a>
+              <a href="/#get-involved">Get Involved</a>
             </Button>
           </div>
 
@@ -92,7 +98,7 @@ export function Navigation() {
               ))}
               <div className="pt-2 border-t border-border mt-2">
                 <Button variant="accent" size="sm" className="w-full" asChild>
-                  <a href="#get-involved">Get Involved</a>
+                  <a href="/#get-involved">Get Involved</a>
                 </Button>
               </div>
             </div>

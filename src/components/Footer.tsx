@@ -47,22 +47,27 @@ export function Footer() {
             <h4 className="font-semibold mb-3">Quick Links</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#problem" className="text-background/70 hover:text-accent transition-colors">
+                <a href="/#problem" className="text-background/70 hover:text-accent transition-colors">
                   The Problem
                 </a>
               </li>
               <li>
-                <a href="#solution" className="text-background/70 hover:text-accent transition-colors">
+                <a href="/#solution" className="text-background/70 hover:text-accent transition-colors">
                   The Solution
                 </a>
               </li>
               <li>
-                <a href="#faq" className="text-background/70 hover:text-accent transition-colors">
+                <a href="/standards" className="text-background/70 hover:text-accent transition-colors">
+                  Standards
+                </a>
+              </li>
+              <li>
+                <a href="/#faq" className="text-background/70 hover:text-accent transition-colors">
                   FAQ
                 </a>
               </li>
               <li>
-                <a href="#get-involved" className="text-background/70 hover:text-accent transition-colors">
+                <a href="/#get-involved" className="text-background/70 hover:text-accent transition-colors">
                   Get Involved
                 </a>
               </li>

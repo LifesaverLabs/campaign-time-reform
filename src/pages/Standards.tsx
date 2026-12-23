@@ -1,0 +1,233 @@
+import { Helmet } from "react-helmet-async";
+import { Globe2, Hammer, MessagesSquare, Scaling, SearchCheck, type LucideIcon } from "lucide-react";
+import { Footer } from "@/components/Footer";
+import { Navigation } from "@/components/Navigation";
+import { Button } from "@/components/ui/button";
+import { useScrollToHash } from "@/hooks/use-scroll-to-hash";
+
+interface Standard {
+  name: string;
+  detail: string;
+}
+
+interface StandardsGroup {
+  id: string;
+  icon: LucideIcon;
+  title: string;
+  summary: string;
+  argument: string[];
+  standards: Standard[];
+}
+
+const CONTACT = "team@lifesaverlabs.us";
+
+const groups: StandardsGroup[] = [
+  {
+    id: "scale",
+    icon: Scaling,
+    title: "Scale matters",
+    summary: "Wise people are everywhere, working at small scale. The slog keeps them from being seen at a larger one.",
+    argument: [
+      "In every country there are people with a gift for sensing the general will and thinking through hard problems. Most of them work at nanoscale, in their own choices and habits, or at microscale, among family, friends, and neighbors. Few ever reach macroscale, where a whole country is shaped, because the slog stands between them and a fair evaluation.",
+      "Think of the people who give TED Talks. Many are strikingly wise about a system or a topic, yet the routes into office are few and narrow, crowded with lawyers climbing a greasy pole. Even a law professor like Lawrence Lessig seems to have taken on the slog only because there was no other way. People like that should have ways to be understood and heard without it.",
+      "The small scales matter in their own right too. The habits we choose, and the ones we decline, ripple out through our partners, families, friends, and communities.",
+    ],
+    standards: [
+      { name: "A path for people who cannot stand the slog", detail: "Create a clear, streamlined way to be evaluated that does not require years of campaigning." },
+      { name: "Judge the thinking", detail: "Weigh how someone reasons and what they have built, not how well known or well funded they are." },
+      { name: "More ways up", detail: "Open routes into office for people from every field, not mainly from law." },
+      { name: "Respect every scale", detail: "Some people are best at nanoscale, some at microscale, milliscale, or macroscale, and some across several. A country needs all of them." },
+    ],
+  },
+  {
+    id: "campaigns",
+    icon: Hammer,
+    title: "Campaigns that leave time to build",
+    summary: "Keep campaigns short, and let candidates stay put and do the work.",
+    argument: [
+      "Whether people volunteer for high office, are drafted, or are chosen some other way, getting there should not wear them out. A slog that pulls them away from important work costs the public the very thing it needs from them.",
+      "Take the idea that a candidate has to visit every state. Travel can show that someone cares. But if we want the fastest and highest-quality work a person can do, they are better off staying in one place and building for the public good than giving the same speech to one crowd after another.",
+    ],
+    standards: [
+      { name: "A short season", detail: "Active campaigning takes no more than about 10% of a term, and never more than 40 weeks." },
+      { name: "No travel test", detail: "Nobody is judged by how many states they visit. Taking part remotely counts." },
+      {
+        name: "Work before show",
+        detail: "At least 80% of public time goes to plans, prototypes, budgets, and measurable progress. At most 20% goes to rallies and personality media.",
+      },
+      { name: "Less repetition", detail: "Find ways to build a movement that do not depend on repeating a stump speech." },
+    ],
+  },
+  {
+    id: "debates",
+    icon: MessagesSquare,
+    title: "Debates that solve problems",
+    summary: "Replace rehearsed speeches with live problem solving and fresh questions.",
+    argument: [
+      "When candidates do meet a crowd, the time should go to solving problems they have not already rehearsed. The crowd supplies the questions, and is encouraged to bring ones the speakers have not heard lately.",
+      "The replies matter too. Much of the public response to elected officials is the shortest possible expression of contempt. Everyone is free to answer that way, but it changes little, it lowers the quality of thought, and it puts good people off serving.",
+    ],
+    standards: [
+      {
+        name: "Fresh questions",
+        detail: "Favor a new angle, a twist on an old problem, or an experience many people share that the speakers have never come across.",
+      },
+      { name: "Live problem solving", detail: "Speakers work through the question in the room, instead of reciting a position." },
+      {
+        name: "Critique that engages",
+        detail: "Call an idea impractical, foolish, or reckless if it is, and say why. Look for what has merit as well.",
+      },
+      { name: "Open to everyone", detail: "Offer captions, sign language, plain-language and translated summaries, and ways to join remotely or later." },
+    ],
+  },
+  {
+    id: "fact-checking",
+    icon: SearchCheck,
+    title: "Fact checking everyone can see",
+    summary: "Check facts as people speak, and show the crowd the help and the reasoning.",
+    argument: [
+      "Facts should be checked continuously while people speak. A speaker who makes a mistake, or who needs a statistic to work out where they stand, should be able to ask and get a live answer.",
+      "That help should never be hidden. When the whole process of reasoning is shared, an audience can see how a person approaches a complex problem and carry the method into their own lives. Young people could watch and see how practical wisdom works, on old questions as well as new ones.",
+    ],
+    standards: [
+      { name: "Continuous", detail: "Checking runs for the whole event, not in an article the next day." },
+      { name: "On request", detail: "Any speaker can ask for a fact. Asking is a sign of care, not weakness." },
+      { name: "Visible", detail: "The crowd sees each question, each answer, and where the answer came from." },
+      { name: "Reasoning in the open", detail: "Speakers show how a fact changed, or did not change, what they think." },
+    ],
+  },
+  {
+    id: "countries",
+    icon: Globe2,
+    title: "Design standards for countries",
+    summary: "Redesign how a country runs with the care we expect of any critical system.",
+    argument: [
+      "Changing how a country works is high-force design. It moves a whole community's culture at once, so it deserves open plans, real tests, and clear responsibility before anyone takes office.",
+      "It also needs people with deep expertise, who know which standard is missing and can tell the story of why it matters. They should be given the freedom to set it, within clear limits.",
+    ],
+    standards: [
+      { name: "Framed in advance", detail: "Reforms are largely drafted before the first day, so time in office goes to refining them and to Congress studying them." },
+      { name: "An open trail", detail: "Drafts, pilots, audits, and results are published with dates, so anyone can check them." },
+      {
+        name: "Shared leadership",
+        detail: "Explore executive teams, such as one coordinator and two leads, with published duties and rules for settling conflicts.",
+      },
+      {
+        name: "Designed for the widest community",
+        detail: "Plan from the start for shift workers, disabled neighbors, rural and low-income communities, people returning from prison, and speakers of every language.",
+      },
+      { name: "Open to better ideas", detail: "No one owns these standards. If your version is better, it should win." },
+    ],
+  },
+];
+
+const openQuestions = [
+  "How do we find and fairly evaluate people whose best work has only been seen at small scale?",
+  "Who checks the facts, and how do we know the checkers are fair?",
+  "How do we find questions a speaker has not heard, without screening out hard ones?",
+  "Which of these standards should be law, and which should be promises that candidates make?",
+  "How can several people share executive power when the Constitution gives it to one President?",
+];
+
+const Standards = () => {
+  useScrollToHash();
+
+  return (
+    <>
+      <Helmet>
+        <title>Standards for Campaigns, Debates, and Countries | Save Us From Slog</title>
+        <meta
+          name="description"
+          content="Suggested standards for shorter campaigns, debates that solve problems, live fact checking everyone can see, and the design of countries."
+        />
+        <link rel="canonical" href="https://SaveUsFromSlog.us/standards" />
+      </Helmet>
+
+      <Navigation solid />
+      <main className="min-h-screen pt-16">
+        <header className="bg-primary text-primary-foreground">
+          <div className="section-container py-16 md:py-20">
+            <h1 className="max-w-3xl text-balance font-display text-4xl font-bold md:text-5xl">
+              Better ways to campaign, debate, and design a country
+            </h1>
+            <p className="mt-5 max-w-2xl text-lg text-primary-foreground/80">
+              These are suggested standards, nonpartisan and open to revision. They are meant to help good people reach
+              office without the slog, and to let everyone see how they think.
+            </p>
+          </div>
+        </header>
+
+        <nav aria-label="On this page" className="section-container pt-10">
+          <ul className="grid gap-4 sm:grid-cols-2">
+            {groups.map(({ id, icon: Icon, title, summary }) => (
+              <li key={id} className="first:sm:col-span-2">
+                <a
+                  href={`#${id}`}
+                  className="flex h-full gap-4 rounded-xl border border-border bg-card p-5 transition-colors hover:border-accent"
+                >
+                  <Icon className="mt-1 h-6 w-6 shrink-0 text-primary" aria-hidden="true" />
+                  <span>
+                    <span className="block font-display text-lg font-semibold text-foreground">{title}</span>
+                    <span className="mt-1 block text-muted-foreground">{summary}</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        {groups.map(({ id, title, argument, standards }) => (
+          <section key={id} id={id} aria-labelledby={`${id}-title`} className="section-container scroll-mt-20 py-12">
+            <div className="grid gap-8 border-t border-border pt-10 lg:grid-cols-2 lg:gap-14">
+              <div>
+                <h2 id={`${id}-title`} className="font-display text-3xl font-bold text-foreground">
+                  {title}
+                </h2>
+                {argument.map((paragraph) => (
+                  <p key={paragraph} className="mt-4 text-lg leading-relaxed text-muted-foreground">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+              <div className="card-elevated self-start">
+                <h3 className="font-display text-xl font-semibold text-foreground">Suggested standards</h3>
+                <dl className="mt-4 space-y-4">
+                  {standards.map(({ name, detail }) => (
+                    <div key={name}>
+                      <dt className="font-semibold text-foreground">{name}</dt>
+                      <dd className="text-muted-foreground">{detail}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            </div>
+          </section>
+        ))}
+
+        <section id="open-questions" aria-labelledby="open-title" className="scroll-mt-20 bg-secondary/50">
+          <div className="section-container py-14">
+            <h2 id="open-title" className="font-display text-3xl font-bold text-foreground">
+              What is still open
+            </h2>
+            <ul className="mt-5 max-w-3xl list-disc space-y-2 pl-6 text-lg text-muted-foreground">
+              {openQuestions.map((question) => (
+                <li key={question}>{question}</li>
+              ))}
+            </ul>
+            <p className="mt-6 max-w-3xl text-lg text-muted-foreground">
+              Have an answer, an objection, or a better standard? Please send it.
+            </p>
+            <Button variant="accent" size="lg" className="mt-6" asChild>
+              <a href={`mailto:${CONTACT}?subject=${encodeURIComponent("Standards for campaigns, debates, and countries")}`}>
+                Email {CONTACT}
+              </a>
+            </Button>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
+};
+
+export default Standards;

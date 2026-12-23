@@ -5,12 +5,16 @@ import { EvidenceSection } from "@/components/EvidenceSection";
 import { SolutionSection } from "@/components/SolutionSection";
 import { FirstAmendmentSection } from "@/components/FirstAmendmentSection";
 import { LateEntrantsSection } from "@/components/LateEntrantsSection";
+import { StandardsTeaser } from "@/components/StandardsTeaser";
 import { FAQSection } from "@/components/FAQSection";
 import { GetInvolvedSection } from "@/components/GetInvolvedSection";
 import { Footer } from "@/components/Footer";
 import { Helmet } from "react-helmet-async";
+import { useScrollToHash } from "@/hooks/use-scroll-to-hash";
 
 const Index = () => {
+  useScrollToHash();
+
   return (
     <>
       <Helmet>
@@ -37,6 +41,7 @@ const Index = () => {
         <SolutionSection />
         <FirstAmendmentSection />
         <LateEntrantsSection />
+        <StandardsTeaser />
         <FAQSection />
         <GetInvolvedSection />
         <Footer />
