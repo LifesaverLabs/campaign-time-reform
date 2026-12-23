@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Helmet } from "react-helmet-async";
-import { Globe2, Hammer, MessagesSquare, Scaling, SearchCheck, type LucideIcon } from "lucide-react";
+import { Globe2, Hammer, MessagesSquare, Scale, Scaling, SearchCheck, type LucideIcon } from "lucide-react";
 import { Footer } from "@/components/Footer";
 import { Navigation } from "@/components/Navigation";
 import { Button } from "@/components/ui/button";
@@ -145,6 +145,28 @@ const groups: StandardsGroup[] = [
     ],
   },
   {
+    id: "equilibrium",
+    icon: Scale,
+    title: "Delta equilibriums",
+    summary: "Press on a system and it readjusts, usually in part and in several ways at once.",
+    argument: [
+      <>
+        In chemistry,{" "}
+        <Source href="https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle">Le Chatelier's principle</Source> says
+        that when a system in balance is disturbed, it shifts in a way that partly offsets the change, and settles into a
+        new balance. A country is not a chemical reaction, but the comparison is useful when we debate policy.
+      </>,
+      "People often argue as if pressing one lever will make one thing happen, at full force. What usually happens is more elastic. Many behaviors each move a little. Some move in the intended direction, some are side effects, and the outcomes come in different proportions.",
+      "So be wary of Chicken Little arguments, where a single action is sure to bring the whole system down. The truth is usually more complex than that.",
+    ],
+    standards: [
+      { name: "Say how much", detail: "Estimate the size of an effect and how sure you are, not only its direction." },
+      { name: "Name the side effects", detail: "List who else will change what they do, and how." },
+      { name: "Show the range", detail: "Give several possible outcomes and how likely each one is, instead of a single certain future." },
+      { name: "Test, measure, adjust", detail: "Start small where possible, see how the system readjusts, and correct course." },
+    ],
+  },
+  {
     id: "countries",
     icon: Globe2,
     title: "Design standards for countries",
@@ -209,7 +231,7 @@ const Standards = () => {
         <nav aria-label="On this page" className="section-container pt-10">
           <ul className="grid gap-4 sm:grid-cols-2">
             {groups.map(({ id, icon: Icon, title, summary }) => (
-              <li key={id} className="first:sm:col-span-2">
+              <li key={id}>
                 <a
                   href={`#${id}`}
                   className="flex h-full gap-4 rounded-xl border border-border bg-card p-5 transition-colors hover:border-accent"

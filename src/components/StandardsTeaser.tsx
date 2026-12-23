@@ -16,6 +16,7 @@ export function StandardsTeaser() {
             <li>Campaigns that leave people time to build.</li>
             <li>Debates that solve problems, with fresh questions.</li>
             <li>Live fact checking that everyone can see.</li>
+            <li>Honest forecasts of what a policy will change, side effects included.</li>
             <li>Design standards for countries.</li>
           </ul>
           <Button variant="accent" size="lg" className="mt-6" asChild>
