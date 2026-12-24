@@ -127,7 +127,7 @@ const groups: StandardsGroup[] = [
         </Source>
         , so the idea was not Romney's alone. By the same account, women's share of senior appointees rose from about 30%
         before that election to 42% in 2004, then fell to 25% of new appointments from 2004 to 2006. That record deserved
-        the airtime. One joke was enough.
+        the airtime. One or two jokes were enough.
       </>,
       "Every child should be able to imagine serving in any of the three branches of government, and to think through its hardest questions: when to rely on influence or education, when force is justified in rare cases, and how to protect everyone's liberties along the way.",
     ],
@@ -136,7 +136,7 @@ const groups: StandardsGroup[] = [
       { name: "Vote your own judgment", detail: "Do not pass over the person you prefer because you expect others to be biased." },
       { name: "Leave bodies out of it", detail: "Do not cover or debate a candidate's height, looks, or apparent age." },
       { name: "No test of faith", detail: "The Constitution bars religious tests for office. Voters and the press can hold to the same standard." },
-      { name: "One joke, then the record", detail: "Question what a candidate did. Do not let a clumsy phrase stand in for it." },
+      { name: "A joke or two, then the record", detail: "Question what a candidate did. Do not let a clumsy phrase stand in for it." },
       { name: "Listen before you look", detail: "Publish some answers and plans without names or photos, so that ideas are judged first." },
       { name: "Teach governing early", detail: "Give every child practice in reasoning as a President, a legislator, and a judge." },
     ],
